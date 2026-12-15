@@ -562,10 +562,10 @@
 <h2>11. Data Retention and Deletion</h2>
 
 <p>
-  Financial records remain in the local application database
-  until you delete them, clear the application's data,
-  uninstall the application or otherwise remove them through
-  available application controls.
+  Financial records are stored in the local encrypted
+  application database. They remain there until you
+  delete them or use an available application or
+  Android data-removal option.
 </p>
 
 <p>
@@ -627,7 +627,7 @@
     Clear foreground location reminder cooldown preferences.
   </li>
   <li>
-    Delete FinTrack's temporary receipt OCR
+    Attempt to delete FinTrack's temporary receipt OCR
     (<code>receipt_tmp</code>) and peer-to-peer transfer
     (<code>p2p_tmp</code>) cache directories.
   </li>
@@ -668,16 +668,18 @@
     <strong>Other system and third-party storage:</strong>
     General Android, WebView, and third-party SDK caches
     are not comprehensively cleared by this control.
-    These can be managed through Android Settings or
-    by uninstalling the app.
+    Their retention and available deletion options may
+    depend on Android and the respective service providers.
   </li>
 </ul>
 
 <p>
   <strong>Storage deletion note:</strong>
-  FinTrack deletes files and cryptographic keys using
-  Android storage and Keystore APIs. This does not
-  physically overwrite the underlying flash-memory blocks.
+  FinTrack uses Android storage and Keystore APIs to
+  attempt removal of application-managed files and
+  cryptographic keys. This does not physically overwrite
+  the underlying flash-memory blocks or guarantee
+  forensic destruction of all stored data.
 </p>
 
 <p>
