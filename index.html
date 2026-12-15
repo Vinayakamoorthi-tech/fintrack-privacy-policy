@@ -4,19 +4,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#6C3FF5">
-  <meta name="description" content="FinTrack Privacy Policy for Android package com.applicationv.fintrack. Learn how FinTrack handles local financial records, optional permissions, encrypted backups, and Google AdMob advertising.">
+  <meta name="theme-color" content="#101018">
+  <meta name="description" content="FinTrack Privacy Policy. Learn how FinTrack stores and protects financial records and handles permissions, advertising and third-party services.">
   <title>Privacy Policy | FinTrack</title>
 
   <style>
     :root {
-      color-scheme: light;
-      --primary: #6C3FF5;
-      --bg: #F7F6FB;
-      --surface: #FFFFFF;
-      --text: #211D35;
-      --muted: #716C83;
-      --border: #EAE5F7;
+      color-scheme: dark;
+      --bg: #101018;
+      --surface: #191923;
+      --text: #eeeeF5;
+      --muted: #b4b4c4;
+      --accent: #c6f432;
+      --border: rgba(255,255,255,.1);
     }
 
     * {
@@ -25,71 +25,47 @@
 
     body {
       margin: 0;
+      padding: 32px 18px;
       background: var(--bg);
       color: var(--text);
-      font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-      line-height: 1.7;
-    }
-
-    header {
-      padding: 54px 20px 42px;
-      text-align: center;
-      background: linear-gradient(135deg, #CFC2FF, #E9E2FF);
-    }
-
-    .logo {
-      display: inline-grid;
-      place-items: center;
-      width: 54px;
-      height: 54px;
-      border-radius: 17px;
-      background: var(--primary);
-      color: white;
-      font-size: 27px;
-      font-weight: 800;
-      margin-bottom: 12px;
-    }
-
-    header h1 {
-      margin: 0;
-      font-size: 34px;
-      letter-spacing: -1px;
-    }
-
-    header p {
-      margin: 7px 0 0;
-      color: #51466F;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Arial, sans-serif;
+      line-height: 1.75;
     }
 
     main {
-      width: min(850px, calc(100% - 32px));
-      margin: 28px auto 60px;
-    }
-
-    .intro,
-    section {
+      width: 100%;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 36px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 24px;
-      margin-bottom: 16px;
     }
 
-    .intro {
-      border-top: 4px solid var(--primary);
+    h1, h2, h3 {
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    h1 {
+      margin-bottom: 8px;
+      font-size: clamp(28px, 5vw, 38px);
     }
 
     h2 {
-      font-size: 20px;
-      margin: 0 0 12px;
+      margin-top: 38px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--border);
+      font-size: 21px;
     }
 
-    p {
-      margin: 9px 0;
+    p, li {
+      color: var(--muted);
     }
 
     ul {
-      padding-left: 22px;
+      padding-left: 24px;
     }
 
     li {
@@ -97,576 +73,645 @@
     }
 
     a {
-      color: var(--primary);
+      color: var(--accent);
       overflow-wrap: anywhere;
     }
 
-    footer {
-      text-align: center;
-      padding: 24px;
-      color: var(--muted);
-      font-size: 13px;
+    .tagline {
+      margin-top: 0;
+      color: var(--accent);
+      font-weight: 600;
     }
 
-    @media (max-width: 520px) {
-      header {
-        padding: 40px 16px 32px;
+    .effective-date {
+      display: inline-block;
+      margin: 14px 0 20px;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .notice {
+      margin: 24px 0;
+      padding: 16px 18px;
+      background: rgba(198,244,50,.07);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+    }
+
+    .notice p {
+      margin: 0;
+    }
+
+    footer {
+      margin-top: 42px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 14px 10px;
       }
 
-      header h1 {
-        font-size: 29px;
-      }
-
-      .intro,
-      section {
-        padding: 19px;
+      main {
+        padding: 22px 18px;
+        border-radius: 12px;
       }
 
       h2 {
-        font-size: 18px;
+        font-size: 19px;
       }
     }
   </style>
 </head>
 
 <body>
+<main>
   <header>
-    <div class="logo" aria-hidden="true">F</div>
     <h1>Privacy Policy</h1>
-    <p>FinTrack — Track Better. Spend Smarter. Stay in Control.</p>
+    <p class="tagline">FinTrack — Track Better. Spend Smarter. Stay in Control.</p>
+    <p class="effective-date">Effective date: December 15, 2026</p>
   </header>
 
-  <main>
-
-    <div class="intro">
-      <p><strong>Effective date:</strong> December 15, 2026</p>
-
-      <p>
-        This Privacy Policy explains how FinTrack
-        (Android package ID <code>com.applicationv.fintrack</code>),
-        published by <strong>Vinayakamoorthi</strong>, handles
-        information when you use the application.
-      </p>
-
-      <p>
-        FinTrack is an offline-first personal finance and expense-tracking
-        application. It allows you to record income and expenses, organize
-        transactions, manage budgets, view reports and use optional features
-        such as receipt scanning, voice entry, notification suggestions,
-        location reminders and encrypted data transfers.
-      </p>
-
-      <p>
-        FinTrack does not require an account, login or registration with
-        a FinTrack-operated server.
-      </p>
-    </div>
-
-    <section>
-      <h2>1. Information Stored on Your Device</h2>
-
-      <p>
-        Depending on the features you use, FinTrack may store the following
-        information locally:
-      </p>
-
-      <ul>
-        <li>Income and expense amounts, transaction dates and descriptions.</li>
-        <li>Categories, budgets, tags and spending preferences.</li>
-        <li>Saved places and their coordinates for location reminders.</li>
-        <li>Recurring payment details and bill-splitting information.</li>
-        <li>App settings, language preferences and reminder preferences.</li>
-        <li>Pending transaction suggestions and duplicate-detection fingerprints.</li>
-      </ul>
-
-      <p>
-        Financial records are stored in a private local database protected
-        using SQLCipher encryption. The database encryption key is protected
-        using Android Keystore facilities. Some application preferences
-        are stored separately using Android DataStore.
-      </p>
-
-      <p>
-        FinTrack does not operate a developer-managed cloud database for
-        your financial ledger. The app also disables Android automatic
-        application backup through its manifest configuration.
-      </p>
-    </section>
-
-    <section>
-      <h2>2. Notification Access and Transaction Suggestions</h2>
-
-      <p>
-        If you voluntarily enable Smart Detection and grant Android
-        Notification Access, FinTrack can examine eligible notification
-        content to identify possible bank or payment transaction alerts.
-      </p>
-
-      <ul>
-        <li>Notification access is optional.</li>
-        <li>Eligible notification content is processed locally by FinTrack.</li>
-        <li>Raw notification content is not intentionally retained as a notification archive.</li>
-        <li>Transaction suggestions are temporary and subject to expiry.</li>
-        <li>Duplicate-detection fingerprints may be retained locally to reduce repeated suggestions.</li>
-        <li>A detected alert never becomes a financial transaction automatically.</li>
-        <li>You must review and explicitly save a suggestion.</li>
-      </ul>
-
-      <p>
-        Android Notification Access can expose notification content from
-        other applications. Enable it only if you understand and accept
-        this permission. You can revoke access through Android settings.
-      </p>
-
-      <p>
-        FinTrack does not request the READ_SMS or RECEIVE_SMS permissions
-        for this notification-listener feature.
-      </p>
-    </section>
-
-    <section>
-      <h2>3. Receipt Scanning, Camera and Photo Picker</h2>
-
-      <p>
-        If you use receipt scanning, FinTrack may request camera access
-        to capture a receipt. You may also select an existing image using
-        the Android Photo Picker without granting broad storage access.
-      </p>
-
-      <p>
-        Receipt text extraction uses Google ML Kit Text Recognition.
-        Receipt images and OCR text extraction are processed on-device.
-        Recognized text may be used to prefill an editable transaction
-        form. You decide whether to save the transaction.
-      </p>
-
-      <p>
-        Temporary receipt image copies are stored in an application cache
-        while processing and are deleted after extraction. FinTrack does
-        not use this feature as a permanent receipt gallery.
-      </p>
-
-      <p>
-        The integrated ML Kit component may transmit limited technical
-        SDK diagnostics and basic app or device metadata to Google over
-        HTTPS for SDK telemetry and stability purposes. This technical
-        communication is separate from receipt image and financial-ledger
-        processing. FinTrack does not intentionally upload your receipt
-        images or extracted financial records through this OCR feature.
-      </p>
-
-      <p>
-        Camera access is optional. You can decline it and continue using
-        other features.
-      </p>
-    </section>
-
-    <section>
-      <h2>4. Voice Entry and Microphone Access</h2>
-
-      <p>
-        If you choose voice entry, FinTrack may request microphone access
-        and use Android speech-recognition services to convert speech
-        into transaction text.
-      </p>
-
-      <p>
-        Recognition may run on-device when supported and available.
-        Depending on your device and selected speech-recognition provider,
-        audio or speech data may instead be processed by an external or
-        network-assisted service under that provider's own privacy policy
-        and terms.
-      </p>
-
-      <p>
-        FinTrack does not guarantee that every device supports fully
-        offline speech recognition. Recognized text is presented for
-        your review. A transaction is not saved until you explicitly
-        confirm it.
-      </p>
-
-      <p>
-        Voice entry is optional. You can enter transactions manually
-        without microphone access.
-      </p>
-    </section>
-
-    <section>
-      <h2>5. Location Reminders</h2>
-
-      <p>
-        If you enable location reminders, FinTrack may request approximate
-        or precise foreground location permission to check your proximity
-        to places you have saved.
-      </p>
-
-      <ul>
-        <li>Location checks occur when you open or resume FinTrack, subject to the reminder cooldown.</li>
-        <li>A one-time location lookup may occur when you choose to use your current location while adding or editing a saved place.</li>
-        <li>Distance calculations and reminder matching are performed locally.</li>
-        <li>Saved place coordinates are stored locally when you save a place.</li>
-        <li>FinTrack does not intentionally maintain a continuous location history or upload your location history to a FinTrack server.</li>
-        <li>FinTrack does not request ACCESS_BACKGROUND_LOCATION for this feature.</li>
-        <li>The feature does not provide continuous background arrival or departure tracking.</li>
-      </ul>
-
-      <p>
-        Location permission is optional. You can enter place coordinates
-        manually or leave location reminders disabled.
-      </p>
-
-      <p>
-        Separately, Google advertising services may derive approximate
-        location from an IP address as described in the Advertising
-        section below.
-      </p>
-    </section>
-
-    <section>
-      <h2>6. Encrypted Backup and Peer-to-Peer Transfers</h2>
-
-      <p>
-        FinTrack supports user-initiated encrypted backup and data-transfer
-        operations using files such as <code>.detbackup</code> and
-        <code>.detp2p</code>.
-      </p>
-
-      <p>
-        These files use password-based key derivation with Argon2id and
-        AES-256-GCM authenticated encryption. You are responsible for
-        keeping your exported files and passwords safe.
-      </p>
-
-      <p>
-        When you choose to save or share a file, Android's Storage Access
-        Framework or the external application you select may handle
-        the destination or transfer.
-      </p>
-
-      <p>
-        Once a file has been exported or shared outside FinTrack's
-        private storage, FinTrack cannot control additional copies
-        or their retention.
-      </p>
-
-      <p>
-        FinTrack does not operate its own cloud backup service.
-      </p>
-    </section>
-
-    <section>
-      <h2>7. Bill Splitting and UPI</h2>
-
-      <p>
-        FinTrack may prepare payment details and open a compatible
-        third-party UPI application when you choose to initiate
-        a payment.
-      </p>
-
-      <p>
-        UPI payments are handled by the external payment application
-        and its payment service providers. FinTrack does not itself
-        process payments, access your bank credentials or verify
-        successful bank settlement.
-      </p>
-
-      <p>
-        You should verify payment status in your payment application
-        or bank records.
-      </p>
-    </section>
-
-    <section>
-      <h2>8. Advertising, Advertising ID and Google UMP Consent</h2>
-
-      <p>
-        Production versions of FinTrack display banner advertisements
-        powered by Google AdMob on the following screens:
-      </p>
-
-      <ul>
-        <li>Home</li>
-        <li>Transactions</li>
-        <li>Reports</li>
-      </ul>
-
-      <p>
-        Advertisements are restricted from sensitive areas such as
-        App Lock screens, settings, privacy screens, transaction
-        forms, receipt scanning, voice entry, backup and transfer
-        screens.
-      </p>
-
-      <p>
-        Your financial transaction amounts, descriptions, categories,
-        notes and ledger balances are not intentionally attached to
-        or shared through FinTrack's advertising requests.
-      </p>
-
-      <p>
-        Google Mobile Ads SDK and Google User Messaging Platform (UMP)
-        may process information to provide advertising services,
-        measure advertising performance, manage consent and help
-        prevent fraud.
-      </p>
-
-      <p>Depending on applicable settings, consent choices and SDK behaviour, information may include:</p>
-
-      <ul>
-        <li>Advertising identifiers, including the Android Advertising ID where available and permitted.</li>
-        <li>Device information and other device or app identifiers.</li>
-        <li>IP address and approximate location derived from IP address.</li>
-        <li>Advertising interactions, such as ad requests and impressions.</li>
-        <li>Technical diagnostics, crash information and performance signals.</li>
-        <li>Consent and privacy preference signals.</li>
-      </ul>
-
-      <p>
-        The Google Mobile Ads SDK may use the Android Advertising ID
-        through the relevant Android permission and system facilities.
-        You can review or reset available advertising identifier
-        settings through your Android device's privacy or advertising
-        settings. The exact menu names may vary by device and Android
-        version.
-      </p>
-
-      <h3>Non-Personalized Ads Only</h3>
-
-      <p>
-        FinTrack provides a <strong>Non-Personalized Ads Only</strong>
-        option under Settings → Privacy Information. When enabled,
-        FinTrack requests non-personalized advertisements using the
-        appropriate ad request setting.
-      </p>
-
-      <p>
-        This setting disables ad personalization for FinTrack's
-        applicable ad requests. It does not stop all advertising
-        requests or guarantee that Google and its services will
-        stop processing IP addresses, basic network information,
-        technical diagnostics or other information required for
-        non-personalized advertising and service operation.
-      </p>
-
-      <h3>Manage Ad Consent Preferences</h3>
-
-      <p>
-        Where Google UMP makes privacy options available for your
-        location or consent status, FinTrack provides a
-        <strong>Manage Ad Consent Preferences</strong> option under
-        Settings → Privacy Information. You can use the available
-        Google privacy form to review or update applicable consent
-        choices.
-      </p>
-
-      <p>
-        Your consent choices may affect which advertising requests
-        can be made. The availability of specific choices depends
-        on applicable legal requirements and Google's consent tools.
-      </p>
-
-      <p>For additional information, review Google's official policies:</p>
-
-      <ul>
-        <li>
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-            Google Privacy Policy
-          </a>
-        </li>
-        <li>
-          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
-            How Google Uses Information for Advertising
-          </a>
-        </li>
-        <li>
-          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">
-            Google AdMob Privacy and Data Disclosure Information
-          </a>
-        </li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>9. Data Sharing and Third-Party Services</h2>
-
-      <p>
-        FinTrack does not sell your personal financial records and
-        does not operate a developer-managed cloud service that
-        uploads your transaction ledger.
-      </p>
-
-      <p>
-        Information may be processed outside FinTrack's local storage
-        through the following services or actions:
-      </p>
-
-      <ul>
-        <li>Google AdMob and UMP for advertising and consent management.</li>
-        <li>Google ML Kit technical diagnostics and SDK telemetry.</li>
-        <li>Android speech-recognition providers when voice entry uses external or network-assisted recognition.</li>
-        <li>External UPI applications when you initiate a payment handoff.</li>
-        <li>Android and other applications when you export or share files.</li>
-      </ul>
-
-      <p>
-        These services operate under their respective privacy policies,
-        technical behaviour and terms. FinTrack does not control their
-        independent data handling.
-      </p>
-    </section>
-
-    <section>
-      <h2>10. Data Retention and Erasure</h2>
-
-      <p>
-        Financial records and saved preferences remain in FinTrack's
-        private application storage until you delete them, clear the
-        app's data, uninstall FinTrack or use the in-app
-        <strong>Erase All Local Data</strong> option.
-      </p>
-
-      <p>
-        The Erase All Local Data feature removes FinTrack's local
-        SQLCipher database and its associated database files,
-        application preferences, relevant Android Keystore key
-        material and temporary application caches used for receipt
-        processing and P2P operations.
-      </p>
-
-      <p>
-        This operation does not delete backup or transfer files that
-        you have already exported outside FinTrack's private storage.
-        You must delete those files separately.
-      </p>
-
-      <p>
-        Google UMP and Google Mobile Services advertising consent
-        preferences are not cleared by FinTrack's local data erasure
-        operation.
-      </p>
-
-      <p>
-        Temporary transaction suggestions and duplicate-detection
-        records may be retained locally for limited periods to
-        support suggestion review and duplicate prevention.
-      </p>
-
-      <p>
-        FinTrack does not provide an account-based cloud deletion
-        portal because it does not operate user accounts or a
-        developer-managed financial-data server.
-      </p>
-    </section>
-
-    <section>
-      <h2>11. Data Security</h2>
-
-      <p>
-        FinTrack uses local database encryption with SQLCipher,
-        Android Keystore key protection, encrypted backup and
-        transfer formats, and optional biometric or device-credential
-        App Lock as part of its security design.
-      </p>
-
-      <p>
-        Android Keystore hardware-backed protection is used where
-        supported by the device and platform.
-      </p>
-
-      <p>
-        No software or storage method can guarantee absolute security.
-        Keep your device updated, use a secure device lock and protect
-        exported backup files and passwords.
-      </p>
-    </section>
-
-    <section>
-      <h2>12. Children's Privacy</h2>
-
-      <p>
-        FinTrack is a general-purpose personal finance utility and
-        is not specifically designed for children.
-      </p>
-
-      <p>
-        FinTrack does not require a user account or collect financial
-        records through a FinTrack-operated server. However, third-party
-        services integrated into the application may process technical
-        information as described in this policy.
-      </p>
-
-      <p>
-        If you have concerns about information being processed through
-        a third-party service, please contact us using the details below.
-      </p>
-    </section>
-
-    <section>
-      <h2>13. Your Choices and Permissions</h2>
-
-      <p>
-        You can choose whether to use optional features and grant
-        their associated Android permissions. You may manage or
-        revoke available permissions through Android settings.
-      </p>
-
-      <ul>
-        <li>Camera access is used for receipt capture.</li>
-        <li>Microphone access is used for optional voice entry.</li>
-        <li>Foreground location access is used for location reminders.</li>
-        <li>Notification access is used for optional payment notification suggestions.</li>
-        <li>Notification permission is used for reminders and alerts.</li>
-      </ul>
-
-      <p>
-        Denying optional permissions does not prevent you from
-        using the core manual expense-tracking features.
-      </p>
-
-      <p>
-        You can also manage advertising personalization and available
-        consent choices through FinTrack's Privacy Information screen.
-      </p>
-    </section>
-
-    <section>
-      <h2>14. Changes to This Policy</h2>
-
-      <p>
-        This Privacy Policy may be updated when FinTrack's features,
-        integrations, third-party SDKs or legal requirements change.
-        The latest version will be published on this webpage with
-        an updated effective date.
-      </p>
-      <p>
-        You should review this page periodically for changes.
-      </p>
-    </section>
-
-    <section>
-      <h2>15. Contact</h2>
-
-      <p>
-        If you have questions or concerns about this Privacy Policy
-        or FinTrack's privacy practices, contact:
-      </p>
-
-      <p><strong>Publisher:</strong> Vinayakamoorthi</p>
-
-      <p>
-        <strong>Email:</strong>
-        <a href="mailto:vinayakamoorthivinayak@gmail.com">
-          vinayakamoorthivinayak@gmail.com
-        </a>
-      </p>
-    </section>
-
-    <footer>
-      © 2026 FinTrack. All rights reserved.
-      <br>
-      Track Better. Spend Smarter. Stay in Control.
-    </footer>
-
-  </main>
+  <p>
+    This Privacy Policy explains how FinTrack handles information when you
+    use the FinTrack Android application.
+  </p>
+
+  <p>
+    FinTrack is designed as an offline-first personal expense tracker.
+    Your financial records are primarily stored locally on your device.
+    Some optional features interact with Android system services and
+    third-party providers. Those interactions are described below.
+  </p>
+
+  <div class="notice">
+    <p>
+      <strong>Important:</strong> FinTrack does not require a FinTrack account
+      and does not operate its own cloud database for your financial ledger.
+      However, optional advertising, speech-recognition and Android services
+      may involve network communication or processing by their respective
+      providers.
+    </p>
+  </div>
+
+  <h2>1. About FinTrack</h2>
+
+  <p>
+    FinTrack is a personal finance and expense-tracking application
+    published by Vinayakamoorthi.
+  </p>
+
+  <p>
+    <strong>Android application ID:</strong>
+    com.applicationv.fintrack
+  </p>
+
+  <p>
+    The application allows users to record income and expenses, organize
+    transactions, view reports, manage budgets and use optional features
+    such as receipt scanning, voice entry, notification suggestions,
+    location reminders, bill splitting and encrypted data transfers.
+  </p>
+
+  <p>
+    FinTrack does not require users to create an account or register with
+    a FinTrack-operated server.
+  </p>
+
+  <h2>2. Information Stored on Your Device</h2>
+
+  <p>
+    Depending on the features you use, FinTrack may store the following
+    information locally:
+  </p>
+
+  <ul>
+    <li>Income and expense amounts, transaction dates, descriptions and categories.</li>
+    <li>Budgets, spending tags and transaction-to-tag assignments.</li>
+    <li>Recurring payment rules and bill-splitting information, including participants and related amounts.</li>
+    <li>Saved places and their coordinates when you create location reminders.</li>
+    <li>Pending transaction suggestions generated from eligible notifications.</li>
+    <li>Duplicate-detection fingerprints used to reduce repeated suggestions.</li>
+    <li>Application settings, language, currency, theme and reminder preferences.</li>
+    <li>App Lock preferences and other security-related application settings.</li>
+  </ul>
+
+  <p>
+    FinTrack uses multiple local storage mechanisms:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Encrypted financial database:</strong>
+      Financial records and related application data are stored in a
+      local Room database protected using SQLCipher encryption.
+      The database encryption key is protected using Android Keystore
+      facilities.
+    </li>
+    <li>
+      <strong>Application preferences:</strong>
+      Some application settings are stored separately using Android
+      DataStore. These preferences are protected by the Android
+      application sandbox but are not encrypted by SQLCipher.
+    </li>
+    <li>
+      <strong>Security-related local metadata:</strong>
+      Certain database-key wrapping information is held in private
+      application storage, with the cryptographic key protected by
+      Android Keystore. Location reminder cooldown timestamps are also
+      stored locally.
+    </li>
+    <li>
+      <strong>Temporary files:</strong>
+      Receipt-processing images and temporary encrypted peer-to-peer
+      transfer files may be held in the application's private cache
+      while the relevant operation is in progress.
+    </li>
+  </ul>
+
+  <p>
+    FinTrack's Android backup configuration excludes its application
+    database and private preference/file storage from Android cloud
+    backup and device-transfer backup. This does not prevent a user from
+    explicitly exporting a backup using FinTrack's backup feature.
+  </p>
+
+  <p>
+    FinTrack does not operate a cloud database for your personal ledger
+    in its current architecture.
+  </p>
+
+  <h2>3. Notification Access and Transaction Suggestions</h2>
+
+  <p>
+    If you voluntarily enable Smart Detection and grant Android
+    Notification Access, FinTrack can examine eligible notification
+    content to identify possible bank or payment transaction alerts.
+  </p>
+
+  <ul>
+    <li>Notification access is optional.</li>
+    <li>Eligible notification content is processed on your device.</li>
+    <li>Raw notification text is not intentionally retained as a notification archive.</li>
+    <li>Extracted transaction suggestions may be stored locally for up to 7 days.</li>
+    <li>Duplicate-detection fingerprints may be retained locally for up to 30 days.</li>
+    <li>These retention periods support suggestion review and duplicate prevention.</li>
+    <li>A detected alert never becomes a financial transaction automatically.</li>
+    <li>You must review and explicitly save a suggestion before it becomes a transaction.</li>
+  </ul>
+
+  <p>
+    Android Notification Access can expose notification content from
+    other applications. You should enable it only if you understand
+    and accept this permission. You can revoke notification access
+    through Android settings.
+  </p>
+
+  <p>
+    FinTrack does not request the READ_SMS or RECEIVE_SMS permissions
+    for this notification-listener feature. Notification content
+    processed by FinTrack is not intentionally uploaded to a
+    FinTrack-operated server.
+  </p>
+
+  <h2>4. Receipt Scanning and Camera Access</h2>
+
+  <p>
+    If you use receipt scanning, FinTrack may request camera access
+    to capture a receipt. You may also select an existing image using
+    the Android Photo Picker.
+  </p>
+
+  <p>
+    Receipt text recognition uses the integrated Google ML Kit
+    on-device text-recognition component. Receipt images are processed
+    locally by FinTrack and are not intentionally uploaded by FinTrack
+    as part of receipt recognition.
+  </p>
+
+  <p>
+    FinTrack may create temporary image files in its private cache
+    during processing. These temporary files are deleted after
+    processing or through applicable cleanup operations. Receipt
+    images are not intended to be retained as a permanent receipt
+    gallery by this feature.
+  </p>
+
+  <p>
+    The integrated Google libraries and Android services may process
+    limited technical information, such as diagnostics or service
+    information, depending on the installed library and device
+    environment. This is separate from FinTrack's receipt-image
+    processing. For more information about Google's handling of
+    information, see
+    <a href="https://policies.google.com/privacy" target="_blank"
+       rel="noopener noreferrer">Google's Privacy Policy</a>.
+  </p>
+
+  <p>
+    Recognized text may be used to prefill an editable transaction
+    form. You decide whether to save the transaction. Receipt
+    recognition does not automatically create a financial transaction.
+  </p>
+
+  <p>
+    You can decline camera access and continue using other features.
+    Image selection through the Android Photo Picker does not require
+    FinTrack to request broad device storage access.
+  </p>
+
+  <h2>5. Voice Entry and Microphone Access</h2>
+
+  <p>
+    If you choose voice entry, FinTrack may request microphone access
+    and use Android speech-recognition services to convert your speech
+    into transaction text.
+  </p>
+
+  <p>
+    FinTrack attempts to use on-device speech recognition when it is
+    supported and available. If on-device recognition is unavailable,
+    the application may use an Android system speech-recognition
+    service that can process audio or speech data through an external
+    or network-assisted provider.
+  </p>
+
+  <p>
+    The handling of audio and speech data by such providers is governed
+    by their own privacy practices and terms. FinTrack does not control
+    the data-handling practices of the selected Android speech provider.
+  </p>
+
+  <p>
+    FinTrack does not intentionally retain microphone recordings as
+    financial records. Recognized text is presented for your review.
+    A transaction is not saved until you explicitly confirm it.
+  </p>
+
+  <p>
+    Voice entry is optional. You can enter transactions manually
+    without microphone access.
+  </p>
+
+  <h2>6. Location Reminders</h2>
+
+  <p>
+    If you enable location reminders, FinTrack may request foreground
+    location permission to check your proximity to places you have saved.
+  </p>
+
+  <ul>
+    <li>Location reminders are disabled by default.</li>
+    <li>Location checks occur when you open or resume FinTrack.</li>
+    <li>A one-time location lookup may also occur when you choose to use your current location while adding or editing a saved place.</li>
+    <li>Distance calculations and reminder matching are performed locally.</li>
+    <li>Saved place coordinates are stored locally in the encrypted database.</li>
+    <li>Current device coordinates used for a check are handled transiently and are not intended to form a stored location history.</li>
+    <li>Reminder cooldown timestamps are stored locally to avoid repeatedly notifying you.</li>
+    <li>FinTrack does not intentionally upload your location history to a FinTrack-operated server.</li>
+    <li>The feature does not provide continuous background arrival or departure tracking.</li>
+  </ul>
+
+  <p>
+    Location services provided by Google Play Services may be used
+    to obtain device location. Their processing is subject to the
+    applicable Google service and privacy terms.
+  </p>
+
+  <p>
+    Location permission is optional. You can enter place coordinates
+    manually or leave location reminders disabled.
+  </p>
+
+  <h2>7. Encrypted Backup and Peer-to-Peer Transfers</h2>
+
+  <p>
+    FinTrack may allow you to create encrypted backup files or
+    transfer selected data to another device using user-initiated
+    sharing methods.
+  </p>
+
+  <p>
+    Backup and transfer files use password-based key derivation
+    and authenticated encryption. These files may contain the
+    financial records and related information selected for export.
+  </p>
+
+  <p>
+    You choose where to save or share an exported file. Android's
+    document picker, share sheet or the selected third-party
+    application may handle the resulting file operation or transfer.
+  </p>
+
+  <p>
+    FinTrack does not operate its own cloud backup service.
+    Once an exported file is saved or shared outside the application,
+    FinTrack cannot control copies held by other applications,
+    devices or recipients.
+  </p>
+
+  <p>
+    You are responsible for keeping exported files and their
+    passwords safe. Anyone who obtains an encrypted backup file
+    and its correct password may be able to access its contents.
+  </p>
+
+  <h2>8. Bill Splitting and UPI</h2>
+
+  <p>
+    FinTrack may prepare payment details and open a compatible
+    third-party UPI application when you choose to initiate a payment.
+  </p>
+
+  <p>
+    Payment details that you enter, such as a payee UPI ID,
+    participant name, amount and note, may be formatted into a
+    UPI payment link and passed to the external application
+    through Android.
+  </p>
+
+  <p>
+    FinTrack does not itself process payments, connect to banking
+    APIs or verify payment success. Payment processing and any
+    associated personal information are handled by the external
+    UPI application and its payment service providers under
+    their own privacy practices.
+  </p>
+
+  <p>
+    You should verify payment status in your payment application
+    or bank records.
+  </p>
+
+  <h2>9. Advertising and Google Services</h2>
+
+  <p>
+    FinTrack integrates Google Mobile Ads and Google's User
+    Messaging Platform (UMP). Advertising may be enabled in
+    applicable releases and is displayed only in designated
+    application areas.
+  </p>
+
+  <p>
+    When advertising is enabled and ad requests are permitted,
+    Google Mobile Ads and its service providers may process
+    information such as:
+  </p>
+
+  <ul>
+    <li>Android Advertising ID, where available and permitted.</li>
+    <li>IP address and information used to estimate approximate location.</li>
+    <li>Device and application information.</li>
+    <li>Ad views, taps and other advertising interactions.</li>
+    <li>Diagnostics and information used for service operation, measurement and fraud prevention.</li>
+    <li>Consent and privacy preference signals.</li>
+  </ul>
+
+  <p>
+    The Android Advertising ID may be controlled through Android's
+    privacy or advertising settings, depending on your device and
+    Android version. Resetting or deleting the Advertising ID does
+    not necessarily stop all advertising-related processing.
+  </p>
+
+  <p>
+    FinTrack may provide a Non-Personalized Ads Only preference.
+    This preference requests non-personalized advertising where
+    supported. It does not mean that all advertising-related
+    information collection, device communication or processing
+    is disabled.
+  </p>
+
+  <p>
+    Google's UMP consent tools may request and store consent
+    preferences where required. Where a privacy-options entry
+    point is available or required, you can use it to review
+    or change applicable consent choices.
+  </p>
+
+  <p>
+    Consent requirements and advertising availability may vary
+    by region, device and release configuration.
+  </p>
+
+  <p>
+    FinTrack does not intentionally provide your financial
+    transaction records, categories, amounts or descriptions
+    to Google Mobile Ads for advertising targeting.
+  </p>
+
+  <p>
+    For more information, review:
+  </p>
+
+  <ul>
+    <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+    <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies and Technologies</a></li>
+    <li><a href="https://support.google.com/admob/" target="_blank" rel="noopener noreferrer">Google AdMob Help</a></li>
+  </ul>
+
+  <h2>10. Data Sharing and Third-Party Processing</h2>
+
+  <p>
+    FinTrack does not sell your personal financial records and
+    does not operate an account-based cloud service that uploads
+    your transaction ledger.
+  </p>
+
+  <p>
+    Depending on the features you choose, information may be
+    processed by third-party services or Android components:
+  </p>
+
+  <ul>
+    <li>
+      <strong>Google Mobile Ads and UMP:</strong>
+      Advertising-related identifiers, device information,
+      diagnostics, ad interactions and consent signals when
+      advertising and consent services are active.
+    </li>
+    <li>
+      <strong>Google Play Services:</strong>
+      Location-related service requests when you use location
+      reminders.
+    </li>
+    <li>
+      <strong>Android speech-recognition providers:</strong>
+      Audio or speech data when the selected recognition service
+      uses external or network-assisted processing.
+    </li>
+    <li>
+      <strong>Android and third-party applications:</strong>
+      Information you choose to pass through UPI payment links,
+      document providers or file-sharing applications.
+    </li>
+  </ul>
+
+  <p>
+    These services operate under their own privacy policies,
+    terms and data-handling practices. FinTrack does not control
+    their independent processing.
+  </p>
+
+  <h2>11. Data Retention and Deletion</h2>
+
+  <p>
+    Financial records remain in the local application database
+    until you delete them, clear the application's data,
+    uninstall the application or otherwise remove them through
+    available application controls.
+  </p>
+
+  <p>
+    Pending transaction suggestions are subject to a local
+    retention period of up to 7 days. Duplicate-detection
+    fingerprints are subject to a local retention period of
+    up to 30 days.
+  </p>
+
+  <p>
+    Temporary receipt-processing files and peer-to-peer
+    transfer files are held in application-private temporary
+    storage and are removed through applicable cleanup
+    operations. Temporary files may remain until a cleanup
+    operation runs.
+  </p>
+
+  <p>
+    Clearing application data or uninstalling FinTrack may
+    remove locally stored financial records, preferences
+    and application-managed encryption material. This may
+    make records that were not exported unrecoverable.
+  </p>
+
+  <p>
+    Exported .detbackup and .detp2p files are outside the
+    application's local storage control once saved or shared.
+    You must delete those files and any copies separately.
+  </p>
+
+  <p>
+    Google Mobile Ads and UMP may maintain their own
+    advertising, service and consent-related information
+    under Google's applicable policies. Clearing FinTrack's
+    local financial data does not necessarily delete
+    information held independently by Google or other
+    third-party providers.
+  </p>
+
+  <p>
+    Android system services and third-party applications
+    may also retain information according to their own
+    retention policies.
+  </p>
+
+  <p>
+    Export an encrypted backup before clearing application
+    data or uninstalling if you want to preserve your records.
+  </p>
+
+  <h2>12. Data Security</h2>
+
+  <p>
+    FinTrack uses local database encryption through SQLCipher,
+    Android Keystore key protection and authenticated
+    encryption for backup and transfer formats.
+  </p>
+
+  <p>
+    Application preferences and some security-related
+    metadata are stored separately from the encrypted
+    financial database and are protected by Android's
+    application storage sandbox.
+  </p>
+
+  <p>
+    FinTrack's Android backup configuration excludes its
+    application data from standard Android cloud backup
+    and device-transfer backup.
+  </p>
+
+  <p>
+    No software or storage method can guarantee absolute
+    security. You should keep your device updated, use a
+    secure device lock and protect exported backup files
+    and passwords.
+  </p>
+
+  <h2>13. Children's Privacy</h2>
+
+  <p>
+    FinTrack is a personal finance utility and is not
+    specifically designed for children.
+  </p>
+
+  <p>
+    FinTrack does not require a FinTrack account or
+    intentionally collect information from children
+    through a FinTrack-operated server. Optional
+    third-party services used through the application
+    remain subject to their own privacy practices and
+    applicable age-related requirements.
+  </p>
+
+  <h2>14. Your Choices and Permissions</h2>
+
+  <p>
+    You can choose whether to use optional features and
+    grant their associated Android permissions.
+    You can manage application permissions through
+    Android settings.
+  </p>
+
+  <ul>
+    <li>Camera access is used for receipt capture.</li>
+    <li>Photo Picker access is used when you select a receipt image.</li>
+    <li>Microphone access is used for voice entry.</li>
+    <li>Notification Access is used for optional Smart Detection.</li>
+    <li>Location access is used for optional location reminders.</li>
+    <li>Advertising preferences and applicable consent choices can be managed through the available in-app controls and Google privacy settings.</li>
+  </ul>
+
+  <p>
+    Denying camera, microphone, notification or location
+    access does not prevent you from using the core
+    manual expense-tracking features.
+  </p>
+
+  <h2>15. Changes to This Policy</h2>
+
+  <p>
+    This Privacy Policy may be updated when FinTrack's
+    features, integrations or legal requirements change.
+    The latest version will be published at this webpage
+    with an updated effective date.
+  </p>
+
+  <h2>16. Contact</h2>
+
+  <p>
+    If you have questions or concerns about this Privacy
+    Policy or FinTrack's privacy practices, contact:
+  </p>
+
+  <p>
+    <strong>Publisher:</strong> Vinayakamoorthi<br>
+    <strong>Email:</strong>
+    <a href="mailto:vinayakamoorthivinayak@gmail.com">
+      vinayakamoorthivinayak@gmail.com
+    </a>
+  </p>
+
+  <footer>
+    <p>© 2026 FinTrack. All rights reserved.</p>
+    <p>Track Better. Spend Smarter. Stay in Control.</p>
+  </footer>
+</main>
 </body>
 </html>
