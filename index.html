@@ -559,62 +559,161 @@
     their independent processing.
   </p>
 
-  <h2>11. Data Retention and Deletion</h2>
+<h2>11. Data Retention and Deletion</h2>
 
-  <p>
-    Financial records remain in the local application database
-    until you delete them, clear the application's data,
-    uninstall the application or otherwise remove them through
-    available application controls.
-  </p>
+<p>
+  Financial records remain in the local application database
+  until you delete them, clear the application's data,
+  uninstall the application or otherwise remove them through
+  available application controls.
+</p>
 
-  <p>
-    Pending transaction suggestions are subject to a local
-    retention period of up to 7 days. Duplicate-detection
-    fingerprints are subject to a local retention period of
-    up to 30 days.
-  </p>
+<p>
+  Pending transaction suggestions are subject to a local
+  retention period of up to 7 days. Duplicate-detection
+  fingerprints are subject to a local retention period of
+  up to 30 days.
+</p>
 
-  <p>
-    Temporary receipt-processing files and peer-to-peer
-    transfer files are held in application-private temporary
-    storage and are removed through applicable cleanup
-    operations. Temporary files may remain until a cleanup
-    operation runs.
-  </p>
+<p>
+  Temporary receipt-processing files and peer-to-peer
+  transfer files are held in application-private temporary
+  storage and are removed through applicable cleanup
+  operations. Temporary files may remain until a cleanup
+  operation runs.
+</p>
 
-  <p>
-    Clearing application data or uninstalling FinTrack may
-    remove locally stored financial records, preferences
-    and application-managed encryption material. This may
-    make records that were not exported unrecoverable.
-  </p>
+<h3>In-App Data Erasure — Erase All Local Data</h3>
 
-  <p>
-    Exported .detbackup and .detp2p files are outside the
-    application's local storage control once saved or shared.
-    You must delete those files and any copies separately.
-  </p>
+<p>
+  FinTrack provides an <strong>Erase All Local Data</strong>
+  option in Settings. When App Lock is enabled, the option
+  requires App Lock verification. Erasure also requires
+  two confirmation steps, including typing
+  <strong>ERASE</strong>.
+</p>
 
-  <p>
-    Google Mobile Ads and UMP may maintain their own
-    advertising, service and consent-related information
-    under Google's applicable policies. Clearing FinTrack's
-    local financial data does not necessarily delete
-    information held independently by Google or other
-    third-party providers.
-  </p>
+<p>After confirmation, FinTrack attempts to:</p>
 
-  <p>
-    Android system services and third-party applications
-    may also retain information according to their own
-    retention policies.
-  </p>
+<ul>
+  <li>
+    Cancel its scheduled daily reminder alarms and active
+    notifications.
+  </li>
+  <li>
+    Close the active local database connection.
+  </li>
+  <li>
+    Delete the encrypted SQLCipher ledger database
+    (including transactions, budgets, categories, tags,
+    recurring rules, bill splits, pending suggestions,
+    and saved reminder places) and recovery or restore
+    staging database files, including their associated
+    WAL, SHM, and journal files.
+  </li>
+  <li>
+    Delete the Android Keystore database encryption and
+    recovery key aliases, together with the wrapped
+    database-key records stored by FinTrack.
+  </li>
+  <li>
+    Reset FinTrack's app preferences, including theme,
+    currency, language preferences, reminder toggles,
+    App Lock settings, and its in-app
+    Non-Personalized Ads Only setting. Daily reminders
+    are left disabled after the reset.
+  </li>
+  <li>
+    Clear foreground location reminder cooldown preferences.
+  </li>
+  <li>
+    Delete FinTrack's temporary receipt OCR
+    (<code>receipt_tmp</code>) and peer-to-peer transfer
+    (<code>p2p_tmp</code>) cache directories.
+  </li>
+</ul>
 
-  <p>
-    Export an encrypted backup before clearing application
-    data or uninstalling if you want to preserve your records.
-  </p>
+<p>
+  If erasure completes successfully, FinTrack restarts as
+  a fresh app. If an erasure is interrupted or fails,
+  FinTrack records an incomplete-erasure state and
+  provides a recovery flow to attempt completion before
+  the local ledger can be reopened.
+</p>
+
+<h3>What This Control Does Not Delete</h3>
+
+<ul>
+  <li>
+    <strong>Exported files:</strong>
+    Encrypted <code>.detbackup</code> backups and
+    <code>.detp2p</code> transfer packages saved outside
+    FinTrack's private app storage are not deleted.
+  </li>
+  <li>
+    <strong>Google advertising consent:</strong>
+    Google User Messaging Platform (UMP) and Google
+    Mobile Services advertising consent preferences are
+    intentionally preserved. FinTrack's own
+    Non-Personalized Ads Only preference is reset with
+    the other app preferences.
+  </li>
+  <li>
+    <strong>Android permissions:</strong>
+    Previously granted Android permissions, including
+    Notifications, Camera, Microphone, Location, and
+    Notification Access, are not revoked by this control.
+  </li>
+  <li>
+    <strong>Other system and third-party storage:</strong>
+    General Android, WebView, and third-party SDK caches
+    are not comprehensively cleared by this control.
+    These can be managed through Android Settings or
+    by uninstalling the app.
+  </li>
+</ul>
+
+<p>
+  <strong>Storage deletion note:</strong>
+  FinTrack deletes files and cryptographic keys using
+  Android storage and Keystore APIs. This does not
+  physically overwrite the underlying flash-memory blocks.
+</p>
+
+<p>
+  Clearing application data or uninstalling FinTrack may
+  remove locally stored financial records, preferences
+  and application-managed encryption material. This may
+  make records that were not exported unrecoverable.
+</p>
+
+<p>
+  Exported <code>.detbackup</code> and
+  <code>.detp2p</code> files are outside the application's
+  local storage control once saved or shared. You must
+  delete those files and any copies separately.
+</p>
+
+<p>
+  Google Mobile Ads and UMP may maintain their own
+  advertising, service and consent-related information
+  under Google's applicable policies. Clearing FinTrack's
+  local financial data does not necessarily delete
+  information held independently by Google or other
+  third-party providers.
+</p>
+
+<p>
+  Android system services and third-party applications
+  may also retain information according to their own
+  retention policies.
+</p>
+
+<p>
+  Export an encrypted backup before clearing application
+  data or uninstalling if you want to preserve your records.
+</p>
+
 
   <h2>12. Data Security</h2>
 
